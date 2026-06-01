@@ -1,0 +1,18 @@
+# Copy this file to android/key.properties and fill in your keystore details.
+# NEVER commit key.properties to git — it contains sensitive credentials.
+#
+# To generate a keystore (run once on Windows):
+#   keytool -genkey -v -keystore C:\Users\aseam\asemaa-release.jks -keyalg RSA -keysize 2048 -validity 10000 -alias pixelmind
+#
+# When prompted:
+#   First and last name:          Pixel Mind
+#   Organizational unit:          Mobile Development
+#   Organization:                 Pixel Mind
+#   City:                         Riyadh
+#   State:                        Riyadh
+#   Country code:                 SA
+#
+storePassword=YOUR_STORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=pixelmind
+storeFile=C:/Users/aseam/asemaa-release.jks

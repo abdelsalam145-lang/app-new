@@ -1,0 +1,3 @@
+// Copy this file to GoogleMapsKeys.xcconfig and fill in your key.
+// Get your key from: https://console.cloud.google.com/
+GOOGLE_MAPS_SDK_KEY = YOUR_IOS_MAPS_SDK_KEY_HERE

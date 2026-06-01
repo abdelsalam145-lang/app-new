@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "26941758562",
+    "project_id": "capital-ofthe-universe",
+    "storage_bucket": "capital-ofthe-universe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:26941758562:android:8849505424293c2c6dc53b",
+        "android_client_info": {
+          "package_name": "com.pixelmind.capitalofuniverse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZsvqgVFyPneqB6lCvz5fA8nAnrysOqjE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

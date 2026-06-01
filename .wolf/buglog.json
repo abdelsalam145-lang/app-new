@@ -1,0 +1,2219 @@
+{
+  "version": 1,
+  "bugs": [
+    {
+      "id": "bug-001",
+      "timestamp": "2026-05-17T07:51:01.502Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/core/constants/api_endpoints.dart",
+      "root_cause": "Had '$baseUrl/orders'",
+      "fix": "Changed to '$baseUrl/order/$id'",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T07:51:01.502Z"
+    },
+    {
+      "id": "bug-002",
+      "timestamp": "2026-05-17T07:52:11.118Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/l10n/intl_ar.arb",
+      "root_cause": "Had \"cancelled\"",
+      "fix": "Changed to \"cancel_order\"",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "arb"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T07:52:11.118Z"
+    },
+    {
+      "id": "bug-003",
+      "timestamp": "2026-05-17T07:53:10.671Z",
+      "error_message": "Missing error handling in unknown",
+      "file": "lib/features/order_details/data/datasources/order_details_remote_data_source.dart",
+      "root_cause": "Code path had no error handling — exceptions would propagate uncaught",
+      "fix": "Added try/catch block",
+      "tags": [
+        "auto-detected",
+        "error-handling",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T07:53:10.671Z"
+    },
+    {
+      "id": "bug-004",
+      "timestamp": "2026-05-17T07:53:22.689Z",
+      "error_message": "Missing error handling in unknown",
+      "file": "lib/features/order_details/data/repositories/order_details_repository_impl.dart",
+      "root_cause": "Code path had no error handling — exceptions would propagate uncaught",
+      "fix": "Added try/catch block",
+      "tags": [
+        "auto-detected",
+        "error-handling",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T07:53:22.689Z"
+    },
+    {
+      "id": "bug-005",
+      "timestamp": "2026-05-17T07:53:41.090Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/order_details/presentation/cubit/order_details_cubit.dart",
+      "root_cause": "2 lines replaced/restructured",
+      "fix": "Rewrote 12→17 lines (2 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T07:53:41.090Z"
+    },
+    {
+      "id": "bug-006",
+      "timestamp": "2026-05-17T07:53:51.346Z",
+      "error_message": "Missing error handling in unknown",
+      "file": "lib/features/order_details/presentation/cubit/order_details_cubit.dart",
+      "root_cause": "Code path had no error handling — exceptions would propagate uncaught",
+      "fix": "Added try/catch block",
+      "tags": [
+        "auto-detected",
+        "error-handling",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T07:53:51.346Z"
+    },
+    {
+      "id": "bug-007",
+      "timestamp": "2026-05-17T07:54:30.743Z",
+      "error_message": "Missing import: package:asemaa_elkoon/core/widgets/snack_bar/app_snack_bar.dart, package:asemaa_elkoon/features/order_details/domain/entities/order_details_entity.dart",
+      "file": "lib/features/order_details/presentation/screens/order_details_screen.dart",
+      "root_cause": "Module(s) not imported: package:asemaa_elkoon/core/widgets/snack_bar/app_snack_bar.dart, package:asemaa_elkoon/features/order_details/domain/entities/order_details_entity.dart",
+      "fix": "Added import(s) for package:asemaa_elkoon/core/widgets/snack_bar/app_snack_bar.dart, package:asemaa_elkoon/features/order_details/domain/entities/order_details_entity.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T07:54:30.743Z"
+    },
+    {
+      "id": "bug-008",
+      "timestamp": "2026-05-17T07:54:47.484Z",
+      "error_message": "Missing guard clause",
+      "file": "lib/features/order_details/presentation/screens/order_details_screen.dart",
+      "root_cause": "No early return/throw for edge case: state is OrderDetailsCancelError",
+      "fix": "Added guard clause: if (state is OrderDetailsCancelError)",
+      "tags": [
+        "auto-detected",
+        "guard-clause",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T07:54:47.484Z"
+    },
+    {
+      "id": "bug-009",
+      "timestamp": "2026-05-17T07:55:32.703Z",
+      "error_message": "Missing await",
+      "file": "lib/features/order_details/presentation/screens/order_details_screen.dart",
+      "root_cause": "Async call without await — returned Promise instead of value",
+      "fix": "Added await to async call",
+      "tags": [
+        "auto-detected",
+        "async-fix",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T07:55:32.703Z"
+    },
+    {
+      "id": "bug-010",
+      "timestamp": "2026-05-17T07:57:28.853Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/order_details/presentation/widgets/order_details_content.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T07:57:28.853Z"
+    },
+    {
+      "id": "bug-011",
+      "timestamp": "2026-05-17T08:16:37.834Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/features/order_details/presentation/widgets/execution_photos/execution_media_preview.dart",
+      "root_cause": "Had 'package:asemaa_elkoon/core/constants/theme/custom",
+      "fix": "Changed to 'package:asemaa_elkoon/core/constants/theme/custom",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T08:16:37.834Z"
+    },
+    {
+      "id": "bug-012",
+      "timestamp": "2026-05-17T08:44:04.092Z",
+      "error_message": "Missing import: package:asemaa_elkoon/core/widgets/dismiss_keyboard_on_tap.dart",
+      "file": "lib/features/order_details/presentation/widgets/cancel_order_dialog.dart",
+      "root_cause": "Module(s) not imported: package:asemaa_elkoon/core/widgets/dismiss_keyboard_on_tap.dart",
+      "fix": "Added import(s) for package:asemaa_elkoon/core/widgets/dismiss_keyboard_on_tap.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T08:44:04.092Z"
+    },
+    {
+      "id": "bug-013",
+      "timestamp": "2026-05-17T08:52:13.483Z",
+      "error_message": "Wrong reference: status should be showCancelOrder",
+      "file": "lib/features/order_details/domain/entities/order_details_entity.dart",
+      "root_cause": "Used \"status\" instead of \"showCancelOrder\"",
+      "fix": "Changed status → showCancelOrder",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T08:52:13.483Z"
+    },
+    {
+      "id": "bug-014",
+      "timestamp": "2026-05-17T08:55:28.775Z",
+      "error_message": "Wrong condition in logic",
+      "file": "lib/features/order_details/presentation/widgets/order_details_content.dart",
+      "root_cause": "Condition was: if (showStatusStepper)",
+      "fix": "Changed to: if (showStatusStepper &&\n                  order.statu)",
+      "tags": [
+        "auto-detected",
+        "logic-fix",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T08:55:28.775Z"
+    },
+    {
+      "id": "bug-015",
+      "timestamp": "2026-05-17T09:07:55.338Z",
+      "error_message": "Wrong reference: post should be get",
+      "file": "lib/features/order_details/data/datasources/order_details_remote_data_source.dart",
+      "root_cause": "Used \"post\" instead of \"get\"",
+      "fix": "Changed post → get",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T09:07:55.338Z"
+    },
+    {
+      "id": "bug-016",
+      "timestamp": "2026-05-17T09:28:23.649Z",
+      "error_message": "Missing import: package:asemaa_elkoon/features/settings/di/settings_di.dart",
+      "file": "lib/core/di/injection_container.dart",
+      "root_cause": "Module(s) not imported: package:asemaa_elkoon/features/settings/di/settings_di.dart",
+      "fix": "Added import(s) for package:asemaa_elkoon/features/settings/di/settings_di.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T09:28:23.649Z"
+    },
+    {
+      "id": "bug-017",
+      "timestamp": "2026-05-17T09:29:13.854Z",
+      "error_message": "Wrong reference: activeColor should be activeThumbColor",
+      "file": "lib/features/settings/presentation/screens/settings_screen.dart",
+      "root_cause": "Used \"activeColor\" instead of \"activeThumbColor\"",
+      "fix": "Changed activeColor → activeThumbColor",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T09:29:13.854Z"
+    },
+    {
+      "id": "bug-018",
+      "timestamp": "2026-05-17T09:36:52.238Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/features/auth/data/datasources/auth_remote_data_source.dart",
+      "root_cause": "Had 'device_type'",
+      "fix": "Changed to 'device_id'",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T09:36:52.239Z"
+    },
+    {
+      "id": "bug-019",
+      "timestamp": "2026-05-17T09:40:35.538Z",
+      "error_message": "Missing import: dart:io",
+      "file": "lib/features/notifications/data/datasources/notification_fcm_handler.dart",
+      "root_cause": "Module(s) not imported: dart:io",
+      "fix": "Added import(s) for dart:io",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T09:40:35.538Z"
+    },
+    {
+      "id": "bug-020",
+      "timestamp": "2026-05-17T09:40:47.421Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/notifications/data/datasources/notification_fcm_handler.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T09:40:47.421Z"
+    },
+    {
+      "id": "bug-021",
+      "timestamp": "2026-05-17T09:40:57.011Z",
+      "error_message": "Missing guard clause",
+      "file": "lib/core/services/device_metadata_service.dart",
+      "root_cause": "No early return/throw for edge case: Platform.isIOS",
+      "fix": "Added guard clause: if (Platform.isIOS)",
+      "tags": [
+        "auto-detected",
+        "guard-clause",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T09:40:57.011Z"
+    },
+    {
+      "id": "bug-022",
+      "timestamp": "2026-05-17T09:53:58.500Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/features/service_request/presentation/widgets/elevator_card_widgets/card_header.dart",
+      "root_cause": "Had 'package:flutter/material.dart'",
+      "fix": "Changed to 'package:flutter_svg/flutter_svg.dart'",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T09:53:58.500Z"
+    },
+    {
+      "id": "bug-023",
+      "timestamp": "2026-05-17T10:06:55.884Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/core/services/device_metadata_service.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T10:06:55.884Z"
+    },
+    {
+      "id": "bug-024",
+      "timestamp": "2026-05-17T12:39:58.038Z",
+      "error_message": "Wrong condition in logic",
+      "file": "lib/features/service_request/presentation/widgets/elevator_card.dart",
+      "root_cause": "Condition was: if (_showsActionButtons)",
+      "fix": "Changed to: if (_showsActionButtons && isEditable)",
+      "tags": [
+        "auto-detected",
+        "logic-fix",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T12:39:58.038Z"
+    },
+    {
+      "id": "bug-025",
+      "timestamp": "2026-05-17T12:40:56.458Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/profile/presentation/widgets/profile_elevators_section.dart",
+      "root_cause": "6 lines replaced/restructured",
+      "fix": "Rewrote 10→19 lines (6 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T12:40:56.458Z"
+    },
+    {
+      "id": "bug-026",
+      "timestamp": "2026-05-17T13:12:18.083Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/notifications/data/models/notification_model.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T13:12:18.083Z"
+    },
+    {
+      "id": "bug-027",
+      "timestamp": "2026-05-17T13:14:44.760Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/notifications/di/notifications_di.dart",
+      "root_cause": "2 lines replaced/restructured",
+      "fix": "Rewrote 4→4 lines (2 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T13:14:44.760Z"
+    },
+    {
+      "id": "bug-028",
+      "timestamp": "2026-05-17T14:00:00.000Z",
+      "error_message": "onTokenRefresh subscription never cancelled on dispose",
+      "file": "lib/features/notifications/data/datasources/notification_fcm_handler.dart",
+      "root_cause": "_listenForTokenRefresh() called listen() but never added the StreamSubscription to _subs, so dispose() never cancelled it",
+      "fix": "Added onTokenRefresh subscription to _subs list",
+      "tags": [
+        "notifications",
+        "memory-leak",
+        "fcm"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T14:00:00.000Z"
+    },
+    {
+      "id": "bug-029",
+      "timestamp": "2026-05-17T14:00:00.000Z",
+      "error_message": "Same notification appears twice when user taps from background",
+      "file": "lib/features/notifications/data/datasources/notification_local_data_source.dart",
+      "root_cause": "onMessage and onMessageOpenedApp both fire for the same messageId when transitioning foreground→background→tap; add() had no duplicate check",
+      "fix": "Guard in add(): skip insert if any existing notification has the same id",
+      "tags": [
+        "notifications",
+        "duplicates",
+        "fcm"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T14:00:00.000Z"
+    },
+    {
+      "id": "bug-030",
+      "timestamp": "2026-05-17T14:00:00.000Z",
+      "error_message": "All API notifications show as unread after every app restart",
+      "file": "lib/features/notifications/data/models/notification_model.dart",
+      "root_cause": "fromApiJson always set isRead: false, ignoring the is_read / read_at fields from the backend",
+      "fix": "Parse isRead = json['is_read'] == true || json['read_at'] != null",
+      "tags": [
+        "notifications",
+        "is_read",
+        "api"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T14:00:00.000Z"
+    },
+    {
+      "id": "bug-031",
+      "timestamp": "2026-05-17T14:00:00.000Z",
+      "error_message": "Notification tap from terminated/background state does not navigate anywhere",
+      "file": "lib/features/notifications/data/datasources/notification_fcm_handler.dart",
+      "root_cause": "getInitialMessage() and onMessageOpenedApp only added to local list; no navigation event was fired. getInitialMessage() also fires before NotificationCubit subscribes (broadcast stream race — event is lost)",
+      "fix": "Added _tapController broadcast stream for background taps; _initialTapPayload cache for terminated-state taps consumed synchronously in cubit init(). NotificationState.pendingNavigation field added. AsemaaApp BlocListener handles navigation via GlobalKey<NavigatorState>. NotificationsScreen gained showBackButton param",
+      "tags": [
+        "notifications",
+        "deep-link",
+        "navigation",
+        "fcm",
+        "race-condition"
+      ],
+      "related_bugs": [
+        "bug-028"
+      ],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T14:00:00.000Z"
+    },
+    {
+      "id": "bug-032",
+      "timestamp": "2026-05-17T13:22:27.298Z",
+      "error_message": "Missing import: package:asemaa_elkoon/core/services/local_notification_service.dart",
+      "file": "lib/features/notifications/data/datasources/notification_fcm_handler.dart",
+      "root_cause": "Module(s) not imported: package:asemaa_elkoon/core/services/local_notification_service.dart",
+      "fix": "Added import(s) for package:asemaa_elkoon/core/services/local_notification_service.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T13:22:27.298Z"
+    },
+    {
+      "id": "bug-033",
+      "timestamp": "2026-05-17T13:22:40.546Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/notifications/data/datasources/notification_fcm_handler.dart",
+      "root_cause": "4 lines replaced/restructured",
+      "fix": "Rewrote 6→10 lines (4 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T13:22:40.546Z"
+    },
+    {
+      "id": "bug-034",
+      "timestamp": "2026-05-17T13:25:55.034Z",
+      "error_message": "Incorrect value in code",
+      "file": "android/app/build.gradle.kts",
+      "root_cause": "Had \"com.android.tools.desugar_jdk_libs:2.1.4\"",
+      "fix": "Changed to \"com.android.tools:desugar_jdk_libs:2.1.4\"",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "kts"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T13:25:55.034Z"
+    },
+    {
+      "id": "bug-035",
+      "timestamp": "2026-05-17T13:39:18.996Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/notifications/data/models/notification_model.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check) | Also: final candidates = [; data['${key}_$locale']?.toString().trim(),",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 2,
+      "last_seen": "2026-05-17T13:39:37.113Z"
+    },
+    {
+      "id": "bug-036",
+      "timestamp": "2026-05-17T13:40:13.135Z",
+      "error_message": "Missing import: package:asemaa_elkoon/core/services/app_locale_provider.dart",
+      "file": "lib/core/services/local_notification_service.dart",
+      "root_cause": "Module(s) not imported: package:asemaa_elkoon/core/services/app_locale_provider.dart",
+      "fix": "Added import(s) for package:asemaa_elkoon/core/services/app_locale_provider.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T13:40:13.135Z"
+    },
+    {
+      "id": "bug-037",
+      "timestamp": "2026-05-17T13:40:24.047Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/core/services/local_notification_service.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T13:40:24.047Z"
+    },
+    {
+      "id": "bug-038",
+      "timestamp": "2026-05-17T13:40:39.638Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/features/shared/app/bootstrap.dart",
+      "root_cause": "Had 'package:asemaa_elkoon/core/services/local_notific",
+      "fix": "Changed to 'package:asemaa_elkoon/core/services/app_locale_pr",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T13:40:39.638Z"
+    },
+    {
+      "id": "bug-039",
+      "timestamp": "2026-05-17T13:40:51.836Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/features/shared/app/asemaa_app.dart",
+      "root_cause": "Had 'package:asemaa_elkoon/features/shared/config/app_",
+      "fix": "Changed to 'package:asemaa_elkoon/features/order_details/pres",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T13:40:51.836Z"
+    },
+    {
+      "id": "bug-040",
+      "timestamp": "2026-05-17T13:40:59.044Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/shared/app/asemaa_app.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T13:40:59.044Z"
+    },
+    {
+      "id": "bug-041",
+      "timestamp": "2026-05-17T13:50:18.563Z",
+      "error_message": "Missing await",
+      "file": "lib/features/notifications/data/datasources/notification_fcm_handler.dart",
+      "root_cause": "Async call without await — returned Promise instead of value",
+      "fix": "Added await to async call",
+      "tags": [
+        "auto-detected",
+        "async-fix",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-17T13:50:18.563Z"
+    },
+    {
+      "id": "bug-042",
+      "timestamp": "2026-05-18T07:36:52.988Z",
+      "error_message": "Missing import: package:intl/intl.dart",
+      "file": "lib/features/service_request/presentation/widgets/elevator_card_widgets/card_data_strip.dart",
+      "root_cause": "Module(s) not imported: package:intl/intl.dart",
+      "fix": "Added import(s) for package:intl/intl.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T07:36:52.988Z"
+    },
+    {
+      "id": "bug-043",
+      "timestamp": "2026-05-18T07:37:07.692Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/service_request/presentation/widgets/elevator_card_widgets/card_data_strip.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T07:37:07.692Z"
+    },
+    {
+      "id": "bug-044",
+      "timestamp": "2026-05-18T07:45:31.566Z",
+      "error_message": "Wrong reference: null should be reasonCancelled",
+      "file": "lib/features/manager_orders/presentation/utils/manager_order_to_order_details_mapper.dart",
+      "root_cause": "Used \"null\" instead of \"reasonCancelled\"",
+      "fix": "Changed null → reasonCancelled",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T07:45:31.566Z"
+    },
+    {
+      "id": "bug-045",
+      "timestamp": "2026-05-18T07:55:57.810Z",
+      "error_message": "Wrong condition in logic",
+      "file": "lib/features/order_details/presentation/widgets/order_details_content.dart",
+      "root_cause": "Condition was: if (showOutcomeMessages && _hasText(order.reasonReject)",
+      "fix": "Changed to: if (showOutcomeMessages && showRejectionReason && _has)",
+      "tags": [
+        "auto-detected",
+        "logic-fix",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T07:55:57.810Z"
+    },
+    {
+      "id": "bug-046",
+      "timestamp": "2026-05-18T08:19:02.237Z",
+      "error_message": "Missing guard clause",
+      "file": "lib/features/worker_app/features/presentation/widgets/reject_reason_sheet.dart",
+      "root_cause": "No early return/throw for edge case: filled != _hasText",
+      "fix": "Added guard clause: if (filled != _hasText)",
+      "tags": [
+        "auto-detected",
+        "guard-clause",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T08:19:02.237Z"
+    },
+    {
+      "id": "bug-047",
+      "timestamp": "2026-05-18T08:19:24.649Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/worker_app/features/presentation/widgets/reject_reason_sheet.dart",
+      "root_cause": "2 lines replaced/restructured",
+      "fix": "Rewrote 4→7 lines (2 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T08:19:24.649Z"
+    },
+    {
+      "id": "bug-048",
+      "timestamp": "2026-05-18T11:34:00.000Z",
+      "error_message": "reason_rejected field always null — reject submission sends status but no reason to API",
+      "file": "lib/features/worker_app/features/presentation/widgets/reject_reason_sheet.dart",
+      "root_cause": "Navigator.pop() in _confirm() can synchronously resolve the showModalBottomSheet future before widget.onConfirm(reason) runs, so the captured local variable `reason` in _showRejectSheet was still null when checked after the await",
+      "fix": "Swapped order in _confirm(): call widget.onConfirm(reason) BEFORE Navigator.of(context).pop() to guarantee the variable is set before the sheet's future resolves",
+      "tags": [
+        "navigator",
+        "async",
+        "timing",
+        "reject",
+        "reason_rejected",
+        "bottom-sheet"
+      ],
+      "related_bugs": [
+        "bug-018"
+      ],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T11:34:00.000Z"
+    },
+    {
+      "id": "bug-049",
+      "timestamp": "2026-05-18T08:56:37.655Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/features/worker_app/features/presentation/widgets/reject_reason_sheet.dart",
+      "root_cause": "Had 'package:flutter/material.dart'",
+      "fix": "Changed to 'package:flutter/foundation.dart'",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 2,
+      "last_seen": "2026-05-18T08:56:42.170Z"
+    },
+    {
+      "id": "bug-050",
+      "timestamp": "2026-05-18T09:05:00.608Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/worker_app/data/datasources/technician_order_status_remote_data_source.dart",
+      "root_cause": "6 lines replaced/restructured",
+      "fix": "Rewrote 9→4 lines (6 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T09:05:00.608Z"
+    },
+    {
+      "id": "bug-051",
+      "timestamp": "2026-05-18T09:07:20.529Z",
+      "error_message": "Missing import: package:flutter/foundation.dart",
+      "file": "lib/features/order_details/data/models/order_details_model.dart",
+      "root_cause": "Module(s) not imported: package:flutter/foundation.dart",
+      "fix": "Added import(s) for package:flutter/foundation.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T09:07:20.529Z"
+    },
+    {
+      "id": "bug-052",
+      "timestamp": "2026-05-18T09:27:37.540Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/features/service_request/presentation/widgets/elevator_card_widgets/card_data_strip.dart",
+      "root_cause": "Had 'package:asemaa_elkoon/core/constants/theme/custom",
+      "fix": "Changed to 'package:asemaa_elkoon/core/helper/size_helper.dar",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T09:27:37.540Z"
+    },
+    {
+      "id": "bug-053",
+      "timestamp": "2026-05-18T09:31:45.143Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/service_request/presentation/widgets/elevator_card_widgets/card_data_strip.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T09:31:45.143Z"
+    },
+    {
+      "id": "bug-054",
+      "timestamp": "2026-05-18T13:05:41.618Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/service_request/presentation/widgets/elevator_card_widgets/card_header.dart",
+      "root_cause": "8 lines replaced/restructured",
+      "fix": "Rewrote 13→8 lines (8 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T13:05:41.618Z"
+    },
+    {
+      "id": "bug-055",
+      "timestamp": "2026-05-18T13:16:29.213Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/l10n/intl_ar.arb",
+      "root_cause": "Had \"مكةالمكرمة\"",
+      "fix": "Changed to \"مكة المكرمة\"",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "arb"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T13:16:29.213Z"
+    },
+    {
+      "id": "bug-056",
+      "timestamp": "2026-05-18T13:21:28.787Z",
+      "error_message": "Wrong reference: hasActiveElevator should be isSubscribed",
+      "file": "lib/features/service_request/presentation/widgets/elevator_card.dart",
+      "root_cause": "Used \"hasActiveElevator\" instead of \"isSubscribed\"",
+      "fix": "Changed hasActiveElevator → isSubscribed",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 2,
+      "last_seen": "2026-05-18T13:22:50.672Z"
+    },
+    {
+      "id": "bug-057",
+      "timestamp": "2026-05-18T13:21:34.067Z",
+      "error_message": "Wrong reference: hasActiveElevator should be isSubscribed",
+      "file": "lib/features/service_request/presentation/widgets/elevator_card_widgets/card_status_row.dart",
+      "root_cause": "Used \"hasActiveElevator\" instead of \"isSubscribed\"",
+      "fix": "Changed hasActiveElevator → isSubscribed",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 2,
+      "last_seen": "2026-05-18T13:22:57.380Z"
+    },
+    {
+      "id": "bug-058",
+      "timestamp": "2026-05-18T13:36:43.886Z",
+      "error_message": "Missing import: package:asemaa_elkoon/core/widgets/snack_bar/app_snack_bar.dart, package:asemaa_elkoon/core/widgets/snack_bar/snack_bar_type.dart, package:asemaa_elkoon/l10n/generated/app_localizations.dart",
+      "file": "lib/features/auth/presentation/screens/register_screen.dart",
+      "root_cause": "Module(s) not imported: package:asemaa_elkoon/core/widgets/snack_bar/app_snack_bar.dart, package:asemaa_elkoon/core/widgets/snack_bar/snack_bar_type.dart, package:asemaa_elkoon/l10n/generated/app_localizations.dart",
+      "fix": "Added import(s) for package:asemaa_elkoon/core/widgets/snack_bar/app_snack_bar.dart, package:asemaa_elkoon/core/widgets/snack_bar/snack_bar_type.dart, package:asemaa_elkoon/l10n/generated/app_localizations.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T13:36:43.886Z"
+    },
+    {
+      "id": "bug-059",
+      "timestamp": "2026-05-18T13:36:52.127Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/auth/presentation/screens/register_screen.dart",
+      "root_cause": "9 lines replaced/restructured",
+      "fix": "Rewrote 27→16 lines (9 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T13:36:52.127Z"
+    },
+    {
+      "id": "bug-060",
+      "timestamp": "2026-05-18T13:57:28.156Z",
+      "error_message": "Wrong reference: _addressController should be _address",
+      "file": "lib/features/auth/presentation/screens/register_screen.dart",
+      "root_cause": "Used \"_addressController\" instead of \"_address\"",
+      "fix": "Changed _addressController → _address",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T13:57:28.156Z"
+    },
+    {
+      "id": "bug-061",
+      "timestamp": "2026-05-18T13:45:00Z",
+      "error_message": "Inactive badge shows on newly created elevator card in profile",
+      "file": "service_request_cubit.dart",
+      "root_cause": "createElevator API response omits is_active or returns null/0. ElevatorValueParser.asBool(null) returns false so isActive=false. addNewElevator inserted the entity directly into the list via _upsertElevator without a reload, so the badge rendered immediately. updateElevator avoids this via _fallbackUpdatedElevator(isActive:true) in the data source but create had no equivalent.",
+      "fix": "Added _reloadElevators(selectedCity, preferredSelectedElevatorId) call after ElevatorSavedSuccessfully effect in addNewElevator. Reload fires silently after the sheet closes and replaces the optimistic entity with the server's correct is_active value.",
+      "tags": [
+        "elevator",
+        "badge",
+        "is_active",
+        "create",
+        "cubit",
+        "profile"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18"
+    },
+    {
+      "id": "bug-062",
+      "timestamp": "2026-05-18T14:44:34.543Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/features/order_details/presentation/widgets/order_details_review_summary_card.dart",
+      "root_cause": "Had 'package:asemaa_elkoon/core/constants/theme/custom",
+      "fix": "Changed to 'package:asemaa_elkoon/core/helper/size_helper.dar",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 2,
+      "last_seen": "2026-05-18T14:44:41.202Z"
+    },
+    {
+      "id": "bug-063",
+      "timestamp": "2026-05-18T14:46:06.807Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/order_details/presentation/widgets/order_details_review_summary_card.dart",
+      "root_cause": "17 lines replaced/restructured",
+      "fix": "Rewrote 32→9 lines (17 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-18T14:46:06.807Z"
+    },
+    {
+      "id": "bug-064",
+      "timestamp": "2026-05-18T14:54:04.290Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/l10n/intl_en.arb",
+      "root_cause": "Had \"Elevator Name\"",
+      "fix": "Changed to \"Building Name\"",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "arb"
+      ],
+      "related_bugs": [],
+      "occurrences": 2,
+      "last_seen": "2026-05-18T14:54:05.892Z"
+    },
+    {
+      "id": "bug-065",
+      "timestamp": "2026-05-19T08:08:06.997Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/profile/data/models/profile_model.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T08:08:06.997Z"
+    },
+    {
+      "id": "bug-066",
+      "timestamp": "2026-05-19T08:08:38.648Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/profile/presentation/widgets/profile_header.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check) | Also: class _StarRatingRow extends StatelessWidget {; final double? rate;",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 2,
+      "last_seen": "2026-05-19T08:08:49.201Z"
+    },
+    {
+      "id": "bug-067",
+      "timestamp": "2026-05-19T08:10:38.585Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/manager_orders/presentation/screens/assign_technician_screen.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T08:10:38.585Z"
+    },
+    {
+      "id": "bug-068",
+      "timestamp": "2026-05-19T08:18:19.043Z",
+      "error_message": "Missing guard clause",
+      "file": "lib/features/service_request/presentation/widgets/elevator_card_widgets/card_header.dart",
+      "root_cause": "No early return/throw for edge case: name.isNotEmpty",
+      "fix": "Added guard clause: if (name.isNotEmpty)",
+      "tags": [
+        "auto-detected",
+        "guard-clause",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T08:18:19.043Z"
+    },
+    {
+      "id": "bug-069",
+      "timestamp": "2026-05-19T08:41:23.417Z",
+      "error_message": "Missing import: dart:convert",
+      "file": "lib/core/services/local_notification_service.dart",
+      "root_cause": "Module(s) not imported: dart:convert",
+      "fix": "Added import(s) for dart:convert",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T08:41:23.417Z"
+    },
+    {
+      "id": "bug-070",
+      "timestamp": "2026-05-19T08:41:40.760Z",
+      "error_message": "Missing error handling in unknown",
+      "file": "lib/core/services/local_notification_service.dart",
+      "root_cause": "Code path had no error handling — exceptions would propagate uncaught",
+      "fix": "Added try/catch block",
+      "tags": [
+        "auto-detected",
+        "error-handling",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T08:41:40.760Z"
+    },
+    {
+      "id": "bug-071",
+      "timestamp": "2026-05-19T08:42:10.259Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/core/services/local_notification_service.dart",
+      "root_cause": "6 lines replaced/restructured",
+      "fix": "Rewrote 33→23 lines (6 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T08:42:10.259Z"
+    },
+    {
+      "id": "bug-072",
+      "timestamp": "2026-05-19T09:10:54.048Z",
+      "error_message": "Missing import: package:asemaa_elkoon/core/di/injection_container.dart, package:asemaa_elkoon/features/auth/data/datasources/auth_local_data_source.dart, package:asemaa_elkoon/features/manager_orders/presentation/screens/manager_order_details_screen.dart, package:asemaa_elkoon/features/order_details/presentation/screens/order_details_screen.dart, package:asemaa_elkoon/features/shared/config/app_role.dart, package:asemaa_elkoon/features/worker_app/features/presentation/screens/technician_order_details_screen.dart",
+      "file": "lib/features/notifications/presentation/screens/notifications_screen.dart",
+      "root_cause": "Module(s) not imported: package:asemaa_elkoon/core/di/injection_container.dart, package:asemaa_elkoon/features/auth/data/datasources/auth_local_data_source.dart, package:asemaa_elkoon/features/manager_orders/presentation/screens/manager_order_details_screen.dart, package:asemaa_elkoon/features/order_details/presentation/screens/order_details_screen.dart, package:asemaa_elkoon/features/shared/config/app_role.dart, package:asemaa_elkoon/features/worker_app/features/presentation/screens/technician_order_details_screen.dart",
+      "fix": "Added import(s) for package:asemaa_elkoon/core/di/injection_container.dart, package:asemaa_elkoon/features/auth/data/datasources/auth_local_data_source.dart, package:asemaa_elkoon/features/manager_orders/presentation/screens/manager_order_details_screen.dart, package:asemaa_elkoon/features/order_details/presentation/screens/order_details_screen.dart, package:asemaa_elkoon/features/shared/config/app_role.dart, package:asemaa_elkoon/features/worker_app/features/presentation/screens/technician_order_details_screen.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T09:10:54.048Z"
+    },
+    {
+      "id": "bug-073",
+      "timestamp": "2026-05-19T09:11:31.049Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/notifications/presentation/screens/notifications_screen.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T09:11:31.049Z"
+    },
+    {
+      "id": "bug-074",
+      "timestamp": "2026-05-19T09:11:55.146Z",
+      "error_message": "Missing import: package:asemaa_elkoon/features/auth/data/datasources/auth_local_data_source.dart, package:asemaa_elkoon/features/manager_orders/presentation/screens/manager_order_details_screen.dart, package:asemaa_elkoon/features/worker_app/features/presentation/screens/technician_order_details_screen.dart",
+      "file": "lib/features/shared/app/asemaa_app.dart",
+      "root_cause": "Module(s) not imported: package:asemaa_elkoon/features/auth/data/datasources/auth_local_data_source.dart, package:asemaa_elkoon/features/manager_orders/presentation/screens/manager_order_details_screen.dart, package:asemaa_elkoon/features/worker_app/features/presentation/screens/technician_order_details_screen.dart",
+      "fix": "Added import(s) for package:asemaa_elkoon/features/auth/data/datasources/auth_local_data_source.dart, package:asemaa_elkoon/features/manager_orders/presentation/screens/manager_order_details_screen.dart, package:asemaa_elkoon/features/worker_app/features/presentation/screens/technician_order_details_screen.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T09:11:55.146Z"
+    },
+    {
+      "id": "bug-075",
+      "timestamp": "2026-05-19T09:12:09.478Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/shared/app/asemaa_app.dart",
+      "root_cause": "3 lines replaced/restructured",
+      "fix": "Rewrote 22→34 lines (3 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T09:12:09.478Z"
+    },
+    {
+      "id": "bug-076",
+      "timestamp": "2026-05-19T09:18:28.934Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/core/helper/phone_formatter.dart",
+      "root_cause": "8 lines replaced/restructured",
+      "fix": "Rewrote 28→49 lines (8 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T09:18:28.934Z"
+    },
+    {
+      "id": "bug-077",
+      "timestamp": "2026-05-19T09:29:53.983Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/order_details/presentation/widgets/order_details_content.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T09:29:53.983Z"
+    },
+    {
+      "id": "bug-078",
+      "timestamp": "2026-05-19T09:33:11.620Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/service_request/presentation/widgets/elevator_card_widgets/card_elevator_numbers_data_tile.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T09:33:11.620Z"
+    },
+    {
+      "id": "bug-079",
+      "timestamp": "2026-05-19T11:27:19.252Z",
+      "error_message": "Missing guard clause",
+      "file": "lib/features/worker_app/features/presentation/shell/technician_shell.dart",
+      "root_cause": "No early return/throw for edge case: curr.notifications.length <= prev.notifications.length",
+      "fix": "Added guard clause: if (curr.notifications.length <= prev.notifi)",
+      "tags": [
+        "auto-detected",
+        "guard-clause",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T11:27:19.252Z"
+    },
+    {
+      "id": "bug-080",
+      "timestamp": "2026-05-19T11:40:51.273Z",
+      "error_message": "Wrong reference: showBackButton should be widget",
+      "file": "lib/features/notifications/presentation/screens/notifications_screen.dart",
+      "root_cause": "Used \"showBackButton\" instead of \"widget\"",
+      "fix": "Changed showBackButton → widget",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T11:40:51.273Z"
+    },
+    {
+      "id": "bug-081",
+      "timestamp": "2026-05-19T12:04:01.306Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/service_request/domain/entities/elevator_entity.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T12:04:01.306Z"
+    },
+    {
+      "id": "bug-082",
+      "timestamp": "2026-05-19T12:04:12.996Z",
+      "error_message": "Wrong reference: elevatorname should be resolvedName",
+      "file": "lib/features/order_details/presentation/widgets/order_details_content.dart",
+      "root_cause": "Used \"elevatorname\" instead of \"resolvedName\"",
+      "fix": "Changed elevatorname → resolvedName",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T12:04:12.996Z"
+    },
+    {
+      "id": "bug-083",
+      "timestamp": "2026-05-19T12:04:43.081Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/service_request/domain/entities/elevator_entity.dart",
+      "root_cause": "8 lines replaced/restructured",
+      "fix": "Rewrote 11→4 lines (8 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T12:04:43.081Z"
+    },
+    {
+      "id": "bug-084",
+      "timestamp": "2026-05-19T12:06:54.860Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/order_details/data/models/order_elevator_model.dart",
+      "root_cause": "2 lines replaced/restructured",
+      "fix": "Rewrote 3→5 lines (2 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19T12:06:54.860Z"
+    },
+    {
+      "id": "bug-085",
+      "timestamp": "2026-05-19T15:00:00.000Z",
+      "error_message": "Notifications not showing in notifications screen for technician role",
+      "file": "lib/features/notifications/presentation/screens/notifications_screen.dart",
+      "root_cause": "NotificationsScreen was a StatelessWidget with no initState, so GET /notifications was never called when the screen opened after login. The initial NotificationCubit.init() ran before login (no auth token), failed with 401, and was silently caught. The screen showed empty with no way to trigger a refresh except pull-to-refresh.",
+      "fix": "Converted NotificationsScreen from StatelessWidget to StatefulWidget. Added initState that calls refresh() via addPostFrameCallback. Also removed the dead-code await refresh() from NotificationCubit.init() when _initialized=true (init() is only called once from AsemaaApp.initState so the branch was never reached again). The screen now fetches notifications with the correct auth token every time it mounts.",
+      "tags": [
+        "notifications",
+        "technician",
+        "auth-timing",
+        "stateless-to-stateful",
+        "silent-failure"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-19"
+    },
+    {
+      "id": "bug-086",
+      "timestamp": "2026-05-20T08:17:25.855Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/service_request/presentation/widgets/elevator_selection_section.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-20T08:17:25.856Z"
+    },
+    {
+      "id": "bug-087",
+      "timestamp": "2026-05-20T08:17:36.257Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/order_details/presentation/widgets/order_header_card.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-20T08:17:36.257Z"
+    },
+    {
+      "id": "bug-088",
+      "timestamp": "2026-05-20T08:19:37.139Z",
+      "error_message": "Missing guard clause",
+      "file": "lib/features/service_request/domain/entities/elevator_entity.dart",
+      "root_cause": "No early return/throw for edge case: v.isNotEmpty",
+      "fix": "Added guard clause: if (v.isNotEmpty)",
+      "tags": [
+        "auto-detected",
+        "guard-clause",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-20T08:19:37.139Z"
+    },
+    {
+      "id": "bug-089",
+      "timestamp": "2026-05-20T08:53:03.262Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/features/service_request/data/models/elevator_request_mapper.dart",
+      "root_cause": "Had 'name'",
+      "fix": "Changed to 'elevator_name'",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-20T08:53:03.262Z"
+    },
+    {
+      "id": "bug-090",
+      "timestamp": "2026-05-20T09:01:03.309Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/order_details/presentation/widgets/order_header_card.dart",
+      "root_cause": "13 lines replaced/restructured",
+      "fix": "Rewrote 36→18 lines (13 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-20T09:01:03.309Z"
+    },
+    {
+      "id": "bug-091",
+      "timestamp": "2026-05-20T09:06:55.115Z",
+      "error_message": "Wrong reference: bottomCenter should be topLeft",
+      "file": "lib/core/widgets/snack_bar/app_snack_bar.dart",
+      "root_cause": "Used \"bottomCenter\" instead of \"topLeft\"",
+      "fix": "Changed bottomCenter → topLeft",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 2,
+      "last_seen": "2026-05-20T09:11:22.755Z"
+    },
+    {
+      "id": "bug-092",
+      "timestamp": "2026-05-20T09:46:55.844Z",
+      "error_message": "Wrong reference: managerId should be categoryImage",
+      "file": "lib/features/manager_orders/domain/entities/manager_order_entity.dart",
+      "root_cause": "Used \"managerId\" instead of \"categoryImage\"",
+      "fix": "Changed managerId → categoryImage",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-20T09:46:55.844Z"
+    },
+    {
+      "id": "bug-093",
+      "timestamp": "2026-05-20T09:47:16.511Z",
+      "error_message": "Wrong reference: managerId should be categoryImage",
+      "file": "lib/features/manager_orders/data/models/manager_order_model.dart",
+      "root_cause": "Used \"managerId\" instead of \"categoryImage\"",
+      "fix": "Changed managerId → categoryImage",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-20T09:47:16.511Z"
+    },
+    {
+      "id": "bug-094",
+      "timestamp": "2026-05-20T09:47:37.418Z",
+      "error_message": "Wrong reference: managerId should be categoryImage",
+      "file": "lib/features/worker_app/domain/entities/technician_order_entity.dart",
+      "root_cause": "Used \"managerId\" instead of \"categoryImage\"",
+      "fix": "Changed managerId → categoryImage",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-20T09:47:37.418Z"
+    },
+    {
+      "id": "bug-095",
+      "timestamp": "2026-05-20T09:47:45.101Z",
+      "error_message": "Wrong reference: managerId should be categoryImage",
+      "file": "lib/features/worker_app/data/models/technician_order_model.dart",
+      "root_cause": "Used \"managerId\" instead of \"categoryImage\"",
+      "fix": "Changed managerId → categoryImage",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-20T09:47:45.101Z"
+    },
+    {
+      "id": "bug-096",
+      "timestamp": "2026-05-20T10:48:32.755Z",
+      "error_message": "Missing import: package:asemaa_elkoon/features/splash/di/splash_di.dart",
+      "file": "lib/core/di/injection_container.dart",
+      "root_cause": "Module(s) not imported: package:asemaa_elkoon/features/splash/di/splash_di.dart",
+      "fix": "Added import(s) for package:asemaa_elkoon/features/splash/di/splash_di.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-20T10:48:32.755Z"
+    },
+    {
+      "id": "bug-097",
+      "timestamp": "2026-05-20T10:48:54.918Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/shared/app/bootstrap.dart",
+      "root_cause": "27 lines replaced/restructured",
+      "fix": "Rewrote 51→27 lines (27 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-20T10:48:54.918Z"
+    },
+    {
+      "id": "bug-098",
+      "timestamp": "2026-05-20T10:50:05.012Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/features/shared/config/app_config.dart",
+      "root_cause": "Had 'عاصمةالكون'",
+      "fix": "Changed to 'عاصمة الكون'",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 4,
+      "last_seen": "2026-05-20T10:50:23.419Z"
+    },
+    {
+      "id": "bug-099",
+      "timestamp": "2026-05-20T11:22:29.411Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/notifications/presentation/utils/notification_route_resolver.dart",
+      "root_cause": "7 lines replaced/restructured",
+      "fix": "Rewrote 19→10 lines (7 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-20T11:22:29.411Z"
+    },
+    {
+      "id": "bug-100",
+      "timestamp": "2026-05-20T12:00:00.000Z",
+      "error_message": "Tapping a notification in the list does not navigate to order details for technician/manager roles",
+      "file": "lib/features/notifications/presentation/utils/notification_route_resolver.dart",
+      "root_cause": "resolve() had overly strict type checks: technician only routed on 'assign_technician', manager only on 'technician_change_status'/'cancel_order'. Any other notification type returned null → silent no-op. Also markAsRead() was never called on in-app notification tap.",
+      "fix": "Removed the type guards for technician and manager branches — if orderId is present, always navigate to the role-appropriate screen. Added markAsRead() call in NotificationsScreen._handleNotificationTap before navigation.",
+      "tags": [
+        "notifications",
+        "deep-link",
+        "navigation",
+        "technician",
+        "manager"
+      ],
+      "related_bugs": [
+        "bug-031",
+        "bug-099"
+      ],
+      "occurrences": 1,
+      "last_seen": "2026-05-20T12:00:00.000Z"
+    },
+    {
+      "id": "bug-101",
+      "timestamp": "2026-05-21T07:10:00.198Z",
+      "error_message": "Missing import: package:asemaa_elkoon/features/settings/data/datasources/settings_remote_data_source.dart",
+      "file": "lib/features/settings/domain/repositories/settings_repository.dart",
+      "root_cause": "Module(s) not imported: package:asemaa_elkoon/features/settings/data/datasources/settings_remote_data_source.dart",
+      "fix": "Added import(s) for package:asemaa_elkoon/features/settings/data/datasources/settings_remote_data_source.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T07:10:00.198Z"
+    },
+    {
+      "id": "bug-102",
+      "timestamp": "2026-05-21T07:14:10.422Z",
+      "error_message": "Missing import: package:asemaa_elkoon/features/settings/domain/usecases/get_support_usecase.dart",
+      "file": "lib/features/settings/di/settings_di.dart",
+      "root_cause": "Module(s) not imported: package:asemaa_elkoon/features/settings/domain/usecases/get_support_usecase.dart",
+      "fix": "Added import(s) for package:asemaa_elkoon/features/settings/domain/usecases/get_support_usecase.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T07:14:10.423Z"
+    },
+    {
+      "id": "bug-103",
+      "timestamp": "2026-05-21T07:16:00.790Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/features/settings/presentation/screens/settings_screen.dart",
+      "root_cause": "Had 'package:asemaa_elkoon/features/settings/presentat",
+      "fix": "Changed to 'package:asemaa_elkoon/features/settings/presentat",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T07:16:00.790Z"
+    },
+    {
+      "id": "bug-104",
+      "timestamp": "2026-05-21T07:16:44.046Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/notifications/presentation/cubit/notification_cubit.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T07:16:44.046Z"
+    },
+    {
+      "id": "bug-105",
+      "timestamp": "2026-05-21T07:17:02.805Z",
+      "error_message": "Missing import: package:asemaa_elkoon/features/auth/data/datasources/auth_local_data_source.dart",
+      "file": "lib/features/notifications/di/notifications_di.dart",
+      "root_cause": "Module(s) not imported: package:asemaa_elkoon/features/auth/data/datasources/auth_local_data_source.dart",
+      "fix": "Added import(s) for package:asemaa_elkoon/features/auth/data/datasources/auth_local_data_source.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T07:17:02.805Z"
+    },
+    {
+      "id": "bug-106",
+      "timestamp": "2026-05-21T07:21:57.997Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/features/notifications/di/notifications_di.dart",
+      "root_cause": "Had 'package:asemaa_elkoon/features/auth/data/datasour",
+      "fix": "Changed to 'package:asemaa_elkoon/features/notifications/data",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T07:21:57.997Z"
+    },
+    {
+      "id": "bug-107",
+      "timestamp": "2026-05-21T07:52:23.963Z",
+      "error_message": "Incorrect value in code",
+      "file": "android/app/src/main/AndroidManifest.xml",
+      "root_cause": "Had \"asemaa_elkoon\"",
+      "fix": "Changed to \"عاصمة الكون\"",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "xml"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T07:52:23.963Z"
+    },
+    {
+      "id": "bug-108",
+      "timestamp": "2026-05-21T08:07:50.118Z",
+      "error_message": "Incorrect value in code",
+      "file": "pubspec.yaml",
+      "root_cause": "Had \"A new Flutter project.\"",
+      "fix": "Changed to \"Capital of the Universe - عاصمة الكون | Elevator ",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "yaml"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T08:07:50.118Z"
+    },
+    {
+      "id": "bug-109",
+      "timestamp": "2026-05-21T08:08:12.180Z",
+      "error_message": "Wrong reference: asemaa should be pixelmind",
+      "file": "android/key.properties",
+      "root_cause": "Used \"asemaa\" instead of \"pixelmind\"",
+      "fix": "Changed asemaa → pixelmind",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "properties"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T08:08:12.180Z"
+    },
+    {
+      "id": "bug-110",
+      "timestamp": "2026-05-21T08:19:49.754Z",
+      "error_message": "Incorrect value in code",
+      "file": "android/app/google-services.json",
+      "root_cause": "Had \"com.example.asemaa_elkoon\"",
+      "fix": "Changed to \"com.asemaaelkoon.app\"",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "json"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T08:19:49.754Z"
+    },
+    {
+      "id": "bug-111",
+      "timestamp": "2026-05-21T08:25:48.667Z",
+      "error_message": "Incorrect value in code",
+      "file": "android/app/google-services.json",
+      "root_cause": "Had \"com.asemaaelkoon.app\"",
+      "fix": "Changed to \"com.pixelmind.capitalofuniverse\"",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "json"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T08:25:48.667Z"
+    },
+    {
+      "id": "bug-112",
+      "timestamp": "2026-05-21T08:30:04.694Z",
+      "error_message": "Wrong reference: pixelmind should be asemaa",
+      "file": "android/key.properties",
+      "root_cause": "Used \"pixelmind\" instead of \"asemaa\"",
+      "fix": "Changed pixelmind → asemaa",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "properties"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T08:30:04.694Z"
+    },
+    {
+      "id": "bug-113",
+      "timestamp": "2026-05-21T12:09:50.997Z",
+      "error_message": "Missing import: package:firebase_messaging/firebase_messaging.dart",
+      "file": "lib/features/auth/data/repositories_Impl/auth_repository_impl.dart",
+      "root_cause": "Module(s) not imported: package:firebase_messaging/firebase_messaging.dart",
+      "fix": "Added import(s) for package:firebase_messaging/firebase_messaging.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T12:09:50.997Z"
+    },
+    {
+      "id": "bug-114",
+      "timestamp": "2026-05-21T12:09:57.731Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/auth/data/repositories_Impl/auth_repository_impl.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T12:09:57.731Z"
+    },
+    {
+      "id": "bug-115",
+      "timestamp": "2026-05-21T12:10:07.291Z",
+      "error_message": "Missing import: dart:developer, package:asemaa_elkoon/features/auth/data/datasources/auth_local_data_source.dart, package:firebase_messaging/firebase_messaging.dart",
+      "file": "lib/features/shared/app/bootstrap.dart",
+      "root_cause": "Module(s) not imported: dart:developer, package:asemaa_elkoon/features/auth/data/datasources/auth_local_data_source.dart, package:firebase_messaging/firebase_messaging.dart",
+      "fix": "Added import(s) for dart:developer, package:asemaa_elkoon/features/auth/data/datasources/auth_local_data_source.dart, package:firebase_messaging/firebase_messaging.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T12:10:07.291Z"
+    },
+    {
+      "id": "bug-116",
+      "timestamp": "2026-05-21T12:10:24.473Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/shared/app/bootstrap.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T12:10:24.473Z"
+    },
+    {
+      "id": "bug-117",
+      "timestamp": "2026-05-21T12:33:42.328Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/notifications/presentation/widgets/notification_icon_chip.dart",
+      "root_cause": "3 lines replaced/restructured",
+      "fix": "Rewrote 14→25 lines (3 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-21T12:33:42.328Z"
+    },
+    {
+      "id": "bug-118",
+      "timestamp": "2026-05-24T11:14:32.031Z",
+      "error_message": "Wrong return value",
+      "file": "lib/features/notifications/presentation/utils/notification_icon_style_resolver.dart",
+      "root_cause": "Was returning: AppColors.statusRejectedBg;",
+      "fix": "Now returns: AppColors.statusReminderBg;",
+      "tags": [
+        "auto-detected",
+        "return-value",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-24T11:14:32.031Z"
+    },
+    {
+      "id": "bug-119",
+      "timestamp": "2026-05-24T11:14:39.154Z",
+      "error_message": "Wrong reference: statusRejected should be statusReminder",
+      "file": "lib/features/notifications/presentation/utils/notification_icon_style_resolver.dart",
+      "root_cause": "Used \"statusRejected\" instead of \"statusReminder\"",
+      "fix": "Changed statusRejected → statusReminder",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-24T11:14:39.154Z"
+    },
+    {
+      "id": "bug-120",
+      "timestamp": "2026-05-24T11:14:46.697Z",
+      "error_message": "Missing import: package:asemaa_elkoon/core/constants/theme/custom_colors.dart",
+      "file": "test/features/notifications/presentation/utils/notification_icon_style_resolver_test.dart",
+      "root_cause": "Module(s) not imported: package:asemaa_elkoon/core/constants/theme/custom_colors.dart",
+      "fix": "Added import(s) for package:asemaa_elkoon/core/constants/theme/custom_colors.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-24T11:14:46.697Z"
+    },
+    {
+      "id": "bug-121",
+      "timestamp": "2026-05-24T11:48:59.431Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/notifications/data/datasources/notification_local_data_source.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-24T11:48:59.431Z"
+    },
+    {
+      "id": "bug-122",
+      "timestamp": "2026-05-24T00:00:00.000Z",
+      "error_message": "Duplicate notifications shown: FCM push (طلب جديد, bell icon, no body) appears alongside API notification (New order, order icon, with body) for the same event",
+      "file": "lib/features/notifications/data/datasources/notification_local_data_source.dart",
+      "root_cause": "FCM and API notifications use different ID schemes (Firebase messageId vs 'api::...'). The dedup in add()/syncFromRemote only checks ID equality, so the same event appears twice.",
+      "fix": "Added _deduplicateFcmNotifications() called at end of syncFromRemote. It builds a set of API notification keys (order_id::type) and removes any non-api:: notification whose key matches.",
+      "tags": [
+        "notifications",
+        "fcm",
+        "deduplication",
+        "duplicate"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-24T00:00:00.000Z"
+    },
+    {
+      "id": "bug-123",
+      "timestamp": "2026-05-24T11:54:03.099Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/order_details/domain/entities/order_details_entity.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-24T11:54:03.099Z"
+    },
+    {
+      "id": "bug-124",
+      "timestamp": "2026-05-24T11:54:10.423Z",
+      "error_message": "Wrong reference: allowElevatorNumberSelection should be showManagerInfo",
+      "file": "lib/features/order_details/presentation/widgets/order_details_content.dart",
+      "root_cause": "Used \"allowElevatorNumberSelection\" instead of \"showManagerInfo\"",
+      "fix": "Changed allowElevatorNumberSelection → showManagerInfo",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 2,
+      "last_seen": "2026-05-24T11:54:17.227Z"
+    },
+    {
+      "id": "bug-125",
+      "timestamp": "2026-05-24T11:54:46.948Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/order_details/presentation/widgets/order_details_overview_section.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-24T11:54:46.948Z"
+    },
+    {
+      "id": "bug-126",
+      "timestamp": "2026-05-24T00:00:00.000Z",
+      "error_message": "Rejected notification shows 'New order' icon — rejected status resolves as pending",
+      "file": "lib/features/notifications/presentation/utils/notification_icon_style_resolver.dart",
+      "root_cause": "_resolveFromPayload read rawType as `type ?? notification_type`. After _mergeRouteData, nested data.type ('new_order') wins via putIfAbsent and sits in data['type']; the specific FCM type ('technician_rejected') lands in data['notification_type']. So rawType='new_order' → _resolveExact returned .pending before checking notification_type.",
+      "fix": "Changed rawType resolution to `notification_type ?? type` so the top-level FCM notification_type is checked first.",
+      "tags": [
+        "notifications",
+        "icon",
+        "type-resolution",
+        "notification_type"
+      ],
+      "related_bugs": [
+        "bug-040"
+      ],
+      "occurrences": 1,
+      "last_seen": "2026-05-24T00:00:00.000Z"
+    },
+    {
+      "id": "bug-127",
+      "timestamp": "2026-05-24T14:51:32.691Z",
+      "error_message": "Incorrect value in code",
+      "file": "lib/core/constants/custom_images.dart",
+      "root_cause": "Had 'assets/images/icons/cotu_logo.svg'",
+      "fix": "Changed to 'assets/images/logo.svg'",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-24T14:51:32.691Z"
+    },
+    {
+      "id": "bug-128",
+      "timestamp": "2026-05-24T15:04:17.729Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/features/notifications/presentation/widgets/notification_list_item.dart",
+      "root_cause": "9 lines replaced/restructured",
+      "fix": "Rewrote 16→10 lines (9 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-24T15:04:17.729Z"
+    },
+    {
+      "id": "bug-129",
+      "timestamp": "2026-05-25T15:01:56.307Z",
+      "error_message": "Significant refactor of ",
+      "file": "lib/core/services/local_notification_service.dart",
+      "root_cause": "7 lines replaced/restructured",
+      "fix": "Rewrote 36→54 lines (7 removed) | Also: final title = NotificationLocalizedText.resolve(; final body = NotificationLocalizedText.resolve(",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 2,
+      "last_seen": "2026-05-25T15:02:17.327Z"
+    },
+    {
+      "id": "bug-130",
+      "timestamp": "2026-05-25T00:00:00.000Z",
+      "error_message": "FCM notifications only appear in in-app list, no system banner in foreground or background on Android/iOS",
+      "file": "lib/core/services/local_notification_service.dart",
+      "root_cause": "Three combined issues in LocalNotificationService.init(): (1) createNotificationChannel() was called BEFORE _plugin.initialize() — on Android the plugin needs initialize() first to access Context, so the channel registration could silently fail. (2) DarwinInitializationSettings() was empty — iOS permissions never requested through flutter_local_notifications. (3) requestNotificationsPermission() was never called explicitly for Android 13+ POST_NOTIFICATIONS — firebase_messaging's requestPermission alone isn't reliable for this. Additionally, show() returned silently when both title and body resolved to empty, and used Importance.high/Priority.high instead of max so banners didn't reliably appear as heads-up.",
+      "fix": "Reordered init(): _plugin.initialize() now runs FIRST, then createNotificationChannel(), then explicit requestNotificationsPermission() (Android) and requestPermissions() (iOS). DarwinInitializationSettings now requests alert/badge/sound. Channel bumped to Importance.max with description, vibration, lights, badge. show() now uses Importance.max + Priority.max + ticker + InterruptionLevel.active, and falls back to app name + generic body so it never silently drops.",
+      "tags": [
+        "notifications",
+        "fcm",
+        "android-13",
+        "post-notifications",
+        "permissions",
+        "channel",
+        "ios",
+        "banner"
+      ],
+      "related_bugs": [
+        "bug-031",
+        "bug-122"
+      ],
+      "occurrences": 1,
+      "last_seen": "2026-05-25T00:00:00.000Z"
+    },
+    {
+      "id": "bug-131",
+      "timestamp": "2026-05-25T15:08:28.729Z",
+      "error_message": "Missing import: dart:ui",
+      "file": "lib/core/services/local_notification_service.dart",
+      "root_cause": "Module(s) not imported: dart:ui",
+      "fix": "Added import(s) for dart:ui",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-25T15:08:28.729Z"
+    },
+    {
+      "id": "bug-132",
+      "timestamp": "2026-05-25T15:43:59.137Z",
+      "error_message": "Missing import: package:asemaa_elkoon/l10n/generated/app_localizations.dart",
+      "file": "lib/features/widgets/input_phone_field.dart",
+      "root_cause": "Module(s) not imported: package:asemaa_elkoon/l10n/generated/app_localizations.dart",
+      "fix": "Added import(s) for package:asemaa_elkoon/l10n/generated/app_localizations.dart",
+      "tags": [
+        "auto-detected",
+        "missing-import",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-25T15:43:59.137Z"
+    },
+    {
+      "id": "bug-133",
+      "timestamp": "2026-05-25T15:44:07.090Z",
+      "error_message": "Wrong return value",
+      "file": "lib/features/widgets/input_phone_field.dart",
+      "root_cause": "Was returning: isArabic ? 'رقم غير صحيح' : 'Invalid phone number'",
+      "fix": "Now returns: AppLocalizations.of(context)!.validation_phone_inv",
+      "tags": [
+        "auto-detected",
+        "return-value",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-25T15:44:07.090Z"
+    },
+    {
+      "id": "bug-134",
+      "timestamp": "2026-05-25T15:51:45.150Z",
+      "error_message": "Wrong reference: SvgPicture should be Image",
+      "file": "lib/features/auth/presentation/widgets/register_header.dart",
+      "root_cause": "Used \"SvgPicture\" instead of \"Image\"",
+      "fix": "Changed SvgPicture → Image",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-25T15:51:45.150Z"
+    },
+    {
+      "id": "bug-135",
+      "timestamp": "2026-05-31T08:38:37.706Z",
+      "error_message": "Null/undefined access in ",
+      "file": "lib/features/notifications/data/datasources/notification_remote_data_source.dart",
+      "root_cause": "Property access on potentially null/undefined value",
+      "fix": "Added null safety (optional chaining or null check)",
+      "tags": [
+        "auto-detected",
+        "null-safety",
+        "dart"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-31T08:38:37.706Z"
+    },
+    {
+      "id": "bug-136",
+      "timestamp": "2026-05-31T00:00:00.000Z",
+      "error_message": "API notifications tap aborts silently — NotificationRouteResolver returns null because payload has no order_id/type. Payload shape: {actions: [], body, color, duration, icon: heroicon-o-..., iconColor, status: warning, title, view, viewData: [], format: filament}",
+      "file": "lib/features/notifications/data/datasources/notification_remote_data_source.dart",
+      "root_cause": "Backend persists Laravel Filament admin-panel notifications (format: filament) into the same /notifications feed mobile reads. Filament rows are UI metadata for the web dashboard only — they contain no order_id, no type (e.g. new_order), no nested order object. NotificationPayloadReader.orderId() correctly returns null, NotificationRouteResolver aborts, and the user sees no navigation on tap. The status field on these rows is also a UI severity (warning/success/danger), not an order status, so the icon resolver picks the wrong icon.",
+      "fix": "Added _isMobileNotification filter in NotificationRemoteDataSourceImpl.getNotifications() that drops items where item['format'] == 'filament' (or data['format'] == 'filament') before mapping to NotificationModel. Logs each drop via dart:developer.log with the row id and created_at for backend traceability. Permanent fix is backend-side: stop persisting Filament admin notifications into mobile users' feeds, or include order_id/type/title_ar/title_en/message_ar/message_en at the top level of the persisted row (matching the FCM data payload).",
+      "tags": [
+        "notifications",
+        "filament",
+        "api",
+        "deep-link",
+        "navigation",
+        "backend-bug",
+        "filter"
+      ],
+      "related_bugs": [
+        "bug-031",
+        "bug-135"
+      ],
+      "occurrences": 1,
+      "last_seen": "2026-05-31T00:00:00.000Z"
+    }
+  ]
+}
